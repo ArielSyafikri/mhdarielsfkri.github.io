@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Digital Alchemist | Portfolio 2026</title>
+    <link rel="stylesheet" href="ariel.css">
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div id="welcome-modal" class="modal-overlay">
+        <div class="modal-content">
+            <h2>Welcome, Traveler.</h2>
+            <p>Siapa nama kamu?</p>
+            <input type="text" id="user-name-input" placeholder="Ketik nama di sini...">
+            <button onclick="closeModal()">Enter Space</button>
+        </div>
+    </div>
+
+    <nav class="glass-nav">
+        <div class="logo">ROYAL.LAB</div>
+        <div class="nav-links">
+            <a href="#projects">Work</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
+
+    <main>
+        <section class="hero">
+            <div class="hero-card main-profile">
+                <div class="avatar-wrapper">
+                    <img src="https://api.dicebear.com/7.x/big-ears-neutral/svg?seed=Felix" alt="Profile" class="avatar-img">
+                </div>
+                <div class="hero-text">
+                    <span class="badge">Available for Work 2026</span>
+                    <h1 id="greeting-title">Ariel safikri</h1>
+                    <p class="role">Fullstack Developer & Visual Storyteller</p>
+                    <a href="https://wa.me/083874572290" class="btn-wa">Hubungi Saya ↗</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="projects" id="projects">
+            <h2 class="sub-heading">Featured Projects</h2>
+            <div class="bento-grid">
+                <div class="card card-1">
+                    <div class="card-icon">⚡</div>
+                    <h3>Web Programming</h3>
+                    <p>Membangun sistem yang scalable dengan teknologi terbaru.</p>
+                </div>
+                <div class="card card-2">
+                    <div class="card-icon">🎨</div>
+                    <h3>Desain Grafis</h3>
+                    <p>Identitas visual yang berani dan tak terlupakan.</p>
+                </div>
+                <div class="card card-3">
+                    <div class="card-icon">🎬</div>
+                    <h3>Cinematography</h3>
+                    <p>Menangkap emosi melalui lensa dan gerakan digital.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="contact" id="contact">
+            <div class="contact-container">
+                <div class="contact-details">
+                    <h2>Let's Collaborate</h2>
+                    <div class="detail-box">
+                        <label>Location</label>
+                        <p>Jl. Syech Silau, Asahan, Indonesia</p>
+                    </div>
+                    <div class="detail-box">
+                        <label>Digital Office</label>
+                        <p>hello@codingcamp.id</p>
+                    </div>
+                </div>
+                <div class="map-wrapper">
+                    <div class="map-mockup">
+                        <span>MAP: JL. SYECH SILAU</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="footer-content">
+            <p>Copyright 2026 — Coding Camp Royal 2026</p>
+            <div class="social-dots">
+                <span></span><span></span><span></span>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function closeModal() {
+            const nameInput = document.getElementById('user-name-input').value;
+            const modal = document.getElementById('welcome-modal');
+            const greeting = document.getElementById('greeting-title');
+            
+            if (nameInput.trim() !== "") {
+                greeting.innerText = `Hi, ${nameInput}!`;
+                modal.style.opacity = '0';
+                setTimeout(() => modal.style.display = 'none', 500);
+            } else {
+                alert("Masukkan namamu dulu ya!");
+            }
+        }
+    </script>
+</body>
+</html>
